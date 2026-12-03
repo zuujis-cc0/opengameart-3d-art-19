@@ -1,0 +1,24 @@
+# Blender MTL File: 'fatty.blend'
+# Material Count: 2
+
+newmtl nail
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.667768 0.585606 0.672961
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd fat_displacement.png
+
+newmtl skin
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.683982 0.474336 0.382400
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 2
+map_Kd fat_displacement.png
